@@ -21,6 +21,6 @@
     "@codecity/analyzer-js-ts": "workspace:*",
     "@codecity/engineering-rules": "workspace:*",
     "@codecity/graph-core": "workspace:*",
-    "tar": "7.5.22"
+    "tar": "8.0.2"
   }
 }
